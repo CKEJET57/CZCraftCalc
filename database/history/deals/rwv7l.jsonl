@@ -61,3 +61,4 @@
 {"item":"rwv7l","hour":"2026-11-27T07:00:00+03:00","deals":2,"amount":2,"turnover":20000.0,"min_unit":10000.0,"max_unit":10000.0,"avg_unit":10000.0,"median_unit":10000.0,"source_records":2,"aggregated_at":"2026-11-27T06:05:15.552434+00:00"}
 {"item":"rwv7l","hour":"2026-11-27T12:00:00+03:00","deals":3,"amount":3,"turnover":6.0,"min_unit":2.0,"max_unit":2.0,"avg_unit":2.0,"median_unit":2.0,"source_records":3,"aggregated_at":"2026-11-27T10:05:31.707114+00:00"}
 {"item":"rwv7l","hour":"2026-11-28T18:00:00+03:00","deals":2,"amount":2,"turnover":3998.0,"min_unit":1999.0,"max_unit":1999.0,"avg_unit":1999.0,"median_unit":1999.0,"source_records":2,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
+{"item":"rwv7l","hour":"2026-11-28T20:00:00+03:00","deals":1,"amount":1,"turnover":1999.0,"min_unit":1999.0,"max_unit":1999.0,"avg_unit":1999.0,"median_unit":1999.0,"source_records":1,"aggregated_at":"2026-11-28T19:05:26.690247+00:00"}

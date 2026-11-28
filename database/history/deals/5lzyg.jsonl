@@ -198,3 +198,4 @@
 {"item":"5lzyg","hour":"2026-11-28T15:00:00+03:00","deals":31,"amount":93,"turnover":39011.0,"min_unit":383.333333,"max_unit":500.0,"avg_unit":419.473118,"median_unit":433.0,"source_records":31,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"5lzyg","hour":"2026-11-28T17:00:00+03:00","deals":1,"amount":3,"turnover":2499.0,"min_unit":833.0,"max_unit":833.0,"avg_unit":833.0,"median_unit":833.0,"source_records":1,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"5lzyg","hour":"2026-11-28T18:00:00+03:00","deals":3,"amount":9,"turnover":7497.0,"min_unit":833.0,"max_unit":833.0,"avg_unit":833.0,"median_unit":833.0,"source_records":3,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
+{"item":"5lzyg","hour":"2026-11-28T21:00:00+03:00","deals":1,"amount":3,"turnover":2111.0,"min_unit":703.666667,"max_unit":703.666667,"avg_unit":703.666667,"median_unit":703.666667,"source_records":1,"aggregated_at":"2026-11-28T19:05:26.690247+00:00"}
