@@ -279,3 +279,4 @@
 {"item":"ovv5","hour":"2026-11-28T16:00:00+03:00","deals":22,"amount":1043,"turnover":149894.0,"min_unit":96.538462,"max_unit":300.0,"avg_unit":143.714286,"median_unit":140.0,"source_records":22,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"ovv5","hour":"2026-11-28T17:00:00+03:00","deals":16,"amount":795,"turnover":113029.0,"min_unit":70.0,"max_unit":159.98,"avg_unit":142.174843,"median_unit":157.48,"source_records":16,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"ovv5","hour":"2026-11-28T18:00:00+03:00","deals":33,"amount":1552,"turnover":541997.0,"min_unit":139.98,"max_unit":980.0,"avg_unit":349.224871,"median_unit":200.0,"source_records":33,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
+{"item":"ovv5","hour":"2026-11-28T19:00:00+03:00","deals":2,"amount":90,"turnover":19000.0,"min_unit":200.0,"max_unit":225.0,"avg_unit":211.111111,"median_unit":212.5,"source_records":2,"aggregated_at":"2026-11-28T17:05:34.375502+00:00"}
