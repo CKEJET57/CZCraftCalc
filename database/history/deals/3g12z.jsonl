@@ -242,3 +242,4 @@
 {"item":"3g12z","hour":"2026-11-28T14:00:00+03:00","deals":1,"amount":50,"turnover":90000.0,"min_unit":1800.0,"max_unit":1800.0,"avg_unit":1800.0,"median_unit":1800.0,"source_records":1,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"3g12z","hour":"2026-11-28T15:00:00+03:00","deals":2,"amount":51,"turnover":93379.0,"min_unit":1800.0,"max_unit":3379.0,"avg_unit":1830.960784,"median_unit":2589.5,"source_records":2,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"3g12z","hour":"2026-11-28T18:00:00+03:00","deals":4,"amount":60,"turnover":120800.0,"min_unit":1980.0,"max_unit":2200.0,"avg_unit":2013.333333,"median_unit":2000.0,"source_records":4,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
+{"item":"3g12z","hour":"2026-11-28T21:00:00+03:00","deals":3,"amount":65,"turnover":121110.0,"min_unit":1799.98,"max_unit":2222.2,"avg_unit":1863.230769,"median_unit":2000.0,"source_records":3,"aggregated_at":"2026-11-28T20:05:21.255573+00:00"}

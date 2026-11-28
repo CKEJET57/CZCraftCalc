@@ -310,3 +310,4 @@
 {"item":"wjwzp","hour":"2026-11-28T15:00:00+03:00","deals":1,"amount":1,"turnover":5500.0,"min_unit":5500.0,"max_unit":5500.0,"avg_unit":5500.0,"median_unit":5500.0,"source_records":1,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"wjwzp","hour":"2026-11-28T16:00:00+03:00","deals":7,"amount":7,"turnover":27191.0,"min_unit":3800.0,"max_unit":3999.0,"avg_unit":3884.428571,"median_unit":3800.0,"source_records":7,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"wjwzp","hour":"2026-11-28T18:00:00+03:00","deals":3,"amount":84,"turnover":170333.0,"min_unit":1875.0,"max_unit":4250.0,"avg_unit":2027.77381,"median_unit":2083.3125,"source_records":3,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
+{"item":"wjwzp","hour":"2026-11-28T19:00:00+03:00","deals":1,"amount":64,"turnover":120000.0,"min_unit":1875.0,"max_unit":1875.0,"avg_unit":1875.0,"median_unit":1875.0,"source_records":1,"aggregated_at":"2026-11-28T20:05:21.255573+00:00"}
