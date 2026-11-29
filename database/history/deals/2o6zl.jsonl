@@ -67,3 +67,4 @@
 {"item":"2o6zl","hour":"2026-11-26T17:00:00+03:00","deals":2,"amount":2,"turnover":9000.0,"min_unit":4500.0,"max_unit":4500.0,"avg_unit":4500.0,"median_unit":4500.0,"source_records":2,"aggregated_at":"2026-11-26T16:05:13.349402+00:00"}
 {"item":"2o6zl","hour":"2026-11-28T13:00:00+03:00","deals":1,"amount":1,"turnover":5555.0,"min_unit":5555.0,"max_unit":5555.0,"avg_unit":5555.0,"median_unit":5555.0,"source_records":1,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
 {"item":"2o6zl","hour":"2026-11-28T14:00:00+03:00","deals":1,"amount":1,"turnover":5555.0,"min_unit":5555.0,"max_unit":5555.0,"avg_unit":5555.0,"median_unit":5555.0,"source_records":1,"aggregated_at":"2026-11-28T16:05:37.337765+00:00"}
+{"item":"2o6zl","hour":"2026-11-29T17:00:00+03:00","deals":2,"amount":2,"turnover":4400.0,"min_unit":2200.0,"max_unit":2200.0,"avg_unit":2200.0,"median_unit":2200.0,"source_records":2,"aggregated_at":"2026-11-29T19:05:33.907935+00:00"}
