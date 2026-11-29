@@ -140,3 +140,4 @@
 {"item":"vr1n","hour":"2026-11-27T19:00:00+03:00","deals":1,"amount":50,"turnover":17000.0,"min_unit":340.0,"max_unit":340.0,"avg_unit":340.0,"median_unit":340.0,"source_records":1,"aggregated_at":"2026-11-27T17:05:28.463405+00:00"}
 {"item":"vr1n","hour":"2026-11-28T03:00:00+03:00","deals":1,"amount":50,"turnover":25000.0,"min_unit":500.0,"max_unit":500.0,"avg_unit":500.0,"median_unit":500.0,"source_records":1,"aggregated_at":"2026-11-28T17:05:34.375502+00:00"}
 {"item":"vr1n","hour":"2026-11-28T16:00:00+03:00","deals":3,"amount":150,"turnover":69800.0,"min_unit":450.0,"max_unit":486.0,"avg_unit":465.333333,"median_unit":460.0,"source_records":3,"aggregated_at":"2026-11-28T17:05:34.375502+00:00"}
+{"item":"vr1n","hour":"2026-11-29T21:00:00+03:00","deals":3,"amount":150,"turnover":26664.0,"min_unit":177.76,"max_unit":177.76,"avg_unit":177.76,"median_unit":177.76,"source_records":3,"aggregated_at":"2026-11-29T20:05:29.091343+00:00"}

@@ -47,3 +47,4 @@
 {"item":"vyrg","hour":"2026-11-28T02:00:00+03:00","deals":4,"amount":7,"turnover":4500.0,"min_unit":500.0,"max_unit":1000.0,"avg_unit":642.857143,"median_unit":625.0,"source_records":4,"aggregated_at":"2026-11-28T19:05:26.690247+00:00"}
 {"item":"vyrg","hour":"2026-11-28T10:00:00+03:00","deals":1,"amount":2,"turnover":10.0,"min_unit":5.0,"max_unit":5.0,"avg_unit":5.0,"median_unit":5.0,"source_records":1,"aggregated_at":"2026-11-28T19:05:26.690247+00:00"}
 {"item":"vyrg","hour":"2026-11-28T13:00:00+03:00","deals":1,"amount":2,"turnover":21.0,"min_unit":10.5,"max_unit":10.5,"avg_unit":10.5,"median_unit":10.5,"source_records":1,"aggregated_at":"2026-11-28T19:05:26.690247+00:00"}
+{"item":"vyrg","hour":"2026-11-29T16:00:00+03:00","deals":8,"amount":16,"turnover":4000.0,"min_unit":100.0,"max_unit":1000.0,"avg_unit":250.0,"median_unit":100.0,"source_records":8,"aggregated_at":"2026-11-29T20:05:29.091343+00:00"}

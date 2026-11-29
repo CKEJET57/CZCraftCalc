@@ -126,3 +126,5 @@
 {"item":"km2p","hour":"2026-11-27T14:00:00+03:00","deals":1,"amount":1,"turnover":2000.0,"min_unit":2000.0,"max_unit":2000.0,"avg_unit":2000.0,"median_unit":2000.0,"source_records":1,"aggregated_at":"2026-11-27T14:05:14.047450+00:00"}
 {"item":"km2p","hour":"2026-11-28T16:00:00+03:00","deals":2,"amount":100,"turnover":44999.0,"min_unit":449.98,"max_unit":450.0,"avg_unit":449.99,"median_unit":449.99,"source_records":2,"aggregated_at":"2026-11-28T17:05:34.375502+00:00"}
 {"item":"km2p","hour":"2026-11-28T18:00:00+03:00","deals":1,"amount":1,"turnover":490.0,"min_unit":490.0,"max_unit":490.0,"avg_unit":490.0,"median_unit":490.0,"source_records":1,"aggregated_at":"2026-11-28T17:05:34.375502+00:00"}
+{"item":"km2p","hour":"2026-11-28T22:00:00+03:00","deals":1,"amount":50,"turnover":15000.0,"min_unit":300.0,"max_unit":300.0,"avg_unit":300.0,"median_unit":300.0,"source_records":1,"aggregated_at":"2026-11-29T20:05:29.091343+00:00"}
+{"item":"km2p","hour":"2026-11-29T09:00:00+03:00","deals":1,"amount":1,"turnover":500.0,"min_unit":500.0,"max_unit":500.0,"avg_unit":500.0,"median_unit":500.0,"source_records":1,"aggregated_at":"2026-11-29T20:05:29.091343+00:00"}
