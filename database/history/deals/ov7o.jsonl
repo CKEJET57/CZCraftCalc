@@ -124,3 +124,4 @@
 {"item":"ov7o","hour":"2026-11-30T00:00:00+03:00","deals":1,"amount":25,"turnover":55990.0,"min_unit":2239.6,"max_unit":2239.6,"avg_unit":2239.6,"median_unit":2239.6,"source_records":1,"aggregated_at":"2026-11-30T15:05:27.190905+00:00"}
 {"item":"ov7o","hour":"2026-11-30T05:00:00+03:00","deals":2,"amount":100,"turnover":175980.0,"min_unit":1759.8,"max_unit":1759.8,"avg_unit":1759.8,"median_unit":1759.8,"source_records":2,"aggregated_at":"2026-11-30T15:05:27.190905+00:00"}
 {"item":"ov7o","hour":"2026-11-30T15:00:00+03:00","deals":1,"amount":1,"turnover":2000.0,"min_unit":2000.0,"max_unit":2000.0,"avg_unit":2000.0,"median_unit":2000.0,"source_records":1,"aggregated_at":"2026-11-30T15:05:27.190905+00:00"}
+{"item":"ov7o","hour":"2026-11-30T19:00:00+03:00","deals":1,"amount":50,"turnover":86990.0,"min_unit":1739.8,"max_unit":1739.8,"avg_unit":1739.8,"median_unit":1739.8,"source_records":1,"aggregated_at":"2026-11-30T19:05:10.817196+00:00"}
