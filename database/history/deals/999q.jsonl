@@ -202,3 +202,4 @@
 {"item":"999q","hour":"2026-11-30T19:00:00+03:00","deals":6,"amount":300,"turnover":60996.0,"min_unit":180.0,"max_unit":240.0,"avg_unit":203.32,"median_unit":199.98,"source_records":6,"aggregated_at":"2026-11-30T20:05:37.596436+00:00"}
 {"item":"999q","hour":"2026-11-30T20:00:00+03:00","deals":9,"amount":430,"turnover":80998.0,"min_unit":180.0,"max_unit":200.0,"avg_unit":188.367442,"median_unit":180.0,"source_records":9,"aggregated_at":"2026-11-30T20:05:37.596436+00:00"}
 {"item":"999q","hour":"2026-11-30T21:00:00+03:00","deals":1,"amount":50,"turnover":12000.0,"min_unit":240.0,"max_unit":240.0,"avg_unit":240.0,"median_unit":240.0,"source_records":1,"aggregated_at":"2026-11-30T20:05:37.596436+00:00"}
+{"item":"999q","hour":"2026-12-01T08:00:00+03:00","deals":1,"amount":1,"turnover":200.0,"min_unit":200.0,"max_unit":200.0,"avg_unit":200.0,"median_unit":200.0,"source_records":1,"aggregated_at":"2026-12-01T07:05:34.874440+00:00"}
